@@ -8,3 +8,13 @@ div{
     height: 40px;
     width: 100%;
 }
+p{
+    background-color: azure;
+    height: 90px;
+    width: 100%;
+}
+h1{
+    background-color: skyblue;
+    height: 70px;
+    width: 100%;
+}
